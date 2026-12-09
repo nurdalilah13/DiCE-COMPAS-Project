@@ -1,0 +1,55 @@
+case_id,condition,cf_index,p_recid_original,p_recid_cf,p_recid_cf_manual_check,margin_below_threshold,predicted_class_cf,reaches_target,differs_from_original,constraints_ok,valid_before_dedup,is_duplicate,counts_as_unique_valid,changed_features,n_changed,constraint_violations,cf_age,cf_priors_count,cf_juv_fel_count,cf_juv_misd_count,cf_juv_other_count,cf_sex,cf_race,cf_c_charge_degree
+10007,basic,0,0.520805,0.378585,0.378585,0.121415,0,True,True,True,True,False,True,juv_other_count: 0 -> 7; c_charge_degree: F -> M,2,none,20,0,0,0,7,Male,African-American,M
+10007,basic,1,0.520805,0.410231,0.410231,0.089769,0,True,True,True,True,False,True,c_charge_degree: F -> M,1,none,20,0,0,0,0,Male,African-American,M
+10007,basic,2,0.520805,0.371756,0.371756,0.128244,0,True,True,True,True,False,True,priors_count: 0 -> 7; juv_misd_count: 0 -> 7,2,none,20,7,0,7,0,Male,African-American,F
+10007,basic,3,0.520805,0.233345,0.233345,0.266655,0,True,True,True,True,False,True,juv_misd_count: 0 -> 5; c_charge_degree: F -> M,2,none,20,0,0,5,0,Male,African-American,M
+10007,basic,4,0.520805,0.295929,0.295929,0.204071,0,True,True,True,True,False,True,juv_misd_count: 0 -> 4; c_charge_degree: F -> M,2,none,20,0,0,4,0,Male,African-American,M
+10007,strict,0,0.520805,0.410231,0.410231,0.089769,0,True,True,True,True,False,True,c_charge_degree: F -> M,1,none,20,0,0,0,0,Male,African-American,M
+10007,strict,1,0.520805,0.473445,0.473445,0.026555,0,True,True,True,True,False,True,priors_count: 0 -> 1; c_charge_degree: F -> M,2,none,20,1,0,0,0,Male,African-American,M
+8247,basic,0,0.545994,0.241287,0.241287,0.258713,0,True,True,True,True,False,True,juv_misd_count: 0 -> 5; c_charge_degree: F -> M,2,none,23,1,0,5,0,Male,African-American,M
+8247,basic,1,0.545994,0.43223,0.43223,0.06777,0,True,True,True,True,False,True,c_charge_degree: F -> M,1,none,23,1,0,0,0,Male,African-American,M
+8247,basic,2,0.545994,0.320013,0.320013,0.179987,0,True,True,True,True,False,True,juv_fel_count: 0 -> 2; juv_misd_count: 0 -> 8,2,none,23,1,2,8,0,Male,African-American,F
+8247,basic,3,0.545994,0.306957,0.306957,0.193043,0,True,True,True,True,False,True,juv_misd_count: 0 -> 4; c_charge_degree: F -> M,2,none,23,1,0,4,0,Male,African-American,M
+8247,basic,4,0.545994,0.340135,0.340135,0.159865,0,True,True,True,True,False,True,priors_count: 1 -> 9; juv_misd_count: 0 -> 8,2,none,23,9,0,8,0,Male,African-American,F
+8247,strict,0,0.545994,0.43223,0.43223,0.06777,0,True,True,True,True,False,True,c_charge_degree: F -> M,1,none,23,1,0,0,0,Male,African-American,M
+8247,strict,1,0.545994,0.494725,0.494725,0.005275,0,True,True,True,True,False,True,priors_count: 1 -> 2; c_charge_degree: F -> M,2,none,23,2,0,0,0,Male,African-American,M
+1239,basic,0,0.577972,0.472956,0.472956,0.027044,0,True,True,True,True,False,True,priors_count: 5 -> 2; juv_fel_count: 0 -> 1,2,none,33,2,1,0,0,Male,African-American,M
+1239,basic,1,0.577972,0.348116,0.348116,0.151884,0,True,True,True,True,False,True,priors_count: 5 -> 1; juv_other_count: 0 -> 7,2,none,33,1,0,0,7,Male,African-American,M
+1239,basic,2,0.577972,0.345377,0.345377,0.154623,0,True,True,True,True,False,True,priors_count: 5 -> 0; juv_other_count: 0 -> 5,2,none,33,0,0,0,5,Male,African-American,M
+1239,basic,3,0.577972,0.329207,0.329207,0.170793,0,True,True,True,True,False,True,juv_misd_count: 0 -> 5; c_charge_degree: M -> F,2,none,33,5,0,5,0,Male,African-American,F
+1239,basic,4,0.577972,0.245917,0.245917,0.254083,0,True,True,True,True,False,True,priors_count: 5 -> 6; juv_misd_count: 0 -> 6,2,none,33,6,0,6,0,Male,African-American,M
+9155,basic,0,0.61232,0.330132,0.330132,0.169868,0,True,True,True,True,False,True,juv_misd_count: 0 -> 5; c_charge_degree: F -> M,2,none,20,1,1,5,0,Male,Caucasian,M
+9155,basic,1,0.61232,0.410079,0.410079,0.089921,0,True,True,True,True,False,True,juv_misd_count: 0 -> 5,1,none,20,1,1,5,0,Male,Caucasian,F
+9155,basic,2,0.61232,0.49859,0.49859,0.00141,0,True,True,True,True,False,True,priors_count: 1 -> 6; juv_misd_count: 0 -> 6,2,none,20,6,1,6,0,Male,Caucasian,F
+9155,basic,3,0.61232,0.382693,0.382693,0.117307,0,True,True,True,True,False,True,juv_misd_count: 0 -> 8; juv_other_count: 0 -> 1,2,none,20,1,1,8,1,Male,Caucasian,F
+9155,basic,4,0.61232,0.478978,0.478978,0.021022,0,True,True,True,True,False,True,juv_misd_count: 0 -> 4,1,none,20,1,1,4,0,Male,Caucasian,F
+173,basic,0,0.649647,0.495662,0.495662,0.004338,0,True,True,True,True,False,True,juv_other_count: 0 -> 6; c_charge_degree: F -> M,2,none,33,5,0,0,6,Male,African-American,M
+173,basic,1,0.649647,0.449561,0.449561,0.050439,0,True,True,True,True,False,True,priors_count: 5 -> 10; juv_misd_count: 0 -> 6,2,none,33,10,0,6,0,Male,African-American,F
+173,basic,2,0.649647,0.225983,0.225983,0.274017,0,True,True,True,True,False,True,priors_count: 5 -> 0; juv_misd_count: 0 -> 4,2,none,33,0,0,4,0,Male,African-American,F
+173,basic,3,0.649647,0.339546,0.339546,0.160454,0,True,True,True,True,False,True,juv_fel_count: 0 -> 2; juv_misd_count: 0 -> 8,2,none,33,5,2,8,0,Male,African-American,F
+173,basic,4,0.649647,0.434544,0.434544,0.065456,0,True,True,True,True,False,True,priors_count: 5 -> 0; juv_other_count: 0 -> 7,2,none,33,0,0,0,7,Male,African-American,F
+10930,basic,0,0.690204,0.375217,0.375217,0.124783,0,True,True,True,True,False,True,juv_misd_count: 2 -> 6,1,none,29,7,0,6,0,Male,African-American,F
+10930,basic,1,0.690204,0.421351,0.421351,0.078649,0,True,True,True,True,False,True,juv_misd_count: 2 -> 8; juv_other_count: 0 -> 1,2,none,29,7,0,8,1,Male,African-American,F
+10930,basic,2,0.690204,0.301293,0.301293,0.198707,0,True,True,True,True,False,True,juv_misd_count: 2 -> 7,1,none,29,7,0,7,0,Male,African-American,F
+10930,basic,3,0.690204,0.189362,0.189362,0.310638,0,True,True,True,True,False,True,juv_misd_count: 2 -> 8; c_charge_degree: F -> M,2,none,29,7,0,8,0,Male,African-American,M
+10930,basic,4,0.690204,0.436076,0.436076,0.063924,0,True,True,True,True,False,True,priors_count: 7 -> 1,1,none,29,1,0,2,0,Male,African-American,F
+6044,basic,0,0.724438,0.42706,0.42706,0.07294,0,True,True,True,True,False,True,juv_fel_count: 0 -> 1; juv_misd_count: 0 -> 6,2,none,19,3,1,6,0,Male,African-American,F
+6044,basic,1,0.724438,0.395442,0.395442,0.104558,0,True,True,True,True,False,True,juv_misd_count: 0 -> 5,1,none,19,3,0,5,0,Male,African-American,F
+6044,basic,2,0.724438,0.365767,0.365767,0.134233,0,True,True,True,True,False,True,priors_count: 3 -> 0; juv_misd_count: 0 -> 4,2,none,19,0,0,4,0,Male,African-American,F
+6044,basic,3,0.724438,0.380005,0.380005,0.119995,0,True,True,True,True,False,True,priors_count: 3 -> 7; juv_misd_count: 0 -> 7,2,none,19,7,0,7,0,Male,African-American,F
+6044,basic,4,0.724438,0.476706,0.476706,0.023294,0,True,True,True,True,False,True,juv_misd_count: 0 -> 4,1,none,19,3,0,4,0,Male,African-American,F
+4453,basic,0,0.756498,0.474498,0.474498,0.025502,0,True,True,True,True,False,True,priors_count: 7 -> 1,1,none,30,1,0,1,0,Male,African-American,F
+4453,basic,1,0.756498,0.293942,0.293942,0.206058,0,True,True,True,True,False,True,juv_misd_count: 1 -> 7,1,none,30,7,0,7,0,Male,African-American,F
+4453,basic,2,0.756498,0.397852,0.397852,0.102148,0,True,True,True,True,False,True,juv_fel_count: 0 -> 1; juv_misd_count: 1 -> 7,2,none,30,7,1,7,0,Male,African-American,F
+4453,basic,3,0.756498,0.412802,0.412802,0.087198,0,True,True,True,True,False,True,juv_misd_count: 1 -> 8; juv_other_count: 0 -> 1,2,none,30,7,0,8,1,Male,African-American,F
+4453,basic,4,0.756498,0.444558,0.444558,0.055442,0,True,True,True,True,False,True,juv_misd_count: 1 -> 5,1,none,30,7,0,5,0,Male,African-American,F
+10674,basic,0,0.790084,0.373492,0.373492,0.126508,0,True,True,True,True,False,True,juv_fel_count: 2 -> 1; juv_misd_count: 1 -> 8,2,none,32,9,1,8,0,Male,African-American,F
+10674,basic,1,0.790084,0.381523,0.381523,0.118477,0,True,True,True,True,False,True,juv_misd_count: 1 -> 8; c_charge_degree: F -> M,2,none,32,9,2,8,0,Male,African-American,M
+10674,basic,2,0.790084,0.45363,0.45363,0.04637,0,True,True,True,True,False,True,juv_fel_count: 2 -> 1; juv_misd_count: 1 -> 7,2,none,32,9,1,7,0,Male,African-American,F
+10674,basic,3,0.790084,0.473446,0.473446,0.026554,0,True,True,True,True,False,True,priors_count: 9 -> 7; juv_misd_count: 1 -> 7,2,none,32,7,2,7,0,Male,African-American,F
+10674,basic,4,0.790084,0.343462,0.343462,0.156538,0,True,True,True,True,False,True,juv_fel_count: 2 -> 0; juv_misd_count: 1 -> 7,2,none,32,9,0,7,0,Male,African-American,F
+9452,basic,0,0.831365,0.479673,0.479673,0.020327,0,True,True,True,True,False,True,priors_count: 12 -> 1; juv_other_count: 1 -> 3,2,none,28,1,0,0,3,Male,African-American,M
+9452,basic,1,0.831365,0.470047,0.470047,0.029953,0,True,True,True,True,False,True,priors_count: 12 -> 4; juv_other_count: 1 -> 7,2,none,28,4,0,0,7,Male,African-American,M
+9452,basic,2,0.831365,0.483101,0.483101,0.016899,0,True,True,True,True,False,True,priors_count: 12 -> 0,1,none,28,0,0,0,1,Male,African-American,M
+9452,basic,3,0.831365,0.371127,0.371127,0.128873,0,True,True,True,True,False,True,priors_count: 12 -> 1; juv_other_count: 1 -> 7,2,none,28,1,0,0,7,Male,African-American,M
+9452,basic,4,0.831365,0.415588,0.415588,0.084412,0,True,True,True,True,False,True,juv_misd_count: 0 -> 7; juv_other_count: 1 -> 0,2,none,28,12,0,7,0,Male,African-American,M

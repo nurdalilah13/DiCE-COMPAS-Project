@@ -1,0 +1,21 @@
+case_id,condition,status,p_recid_original,requested,returned,reaches_target,differs_from_original,constraints_ok,meets_all,duplicates_removed,unique_valid,runtime_s,error,outcome
+10007,basic,ok,0.5208,5,5,5,5,5,5,0,5,0.182,,ok
+10007,strict,ok,0.5208,5,2,2,2,2,2,0,2,0.155,,fewer_than_requested
+8247,basic,ok,0.546,5,5,5,5,5,5,0,5,0.192,,ok
+8247,strict,ok,0.546,5,2,2,2,2,2,0,2,0.148,,fewer_than_requested
+1239,basic,ok,0.578,5,5,5,5,5,5,0,5,0.186,,ok
+1239,strict,no_cf_returned,0.578,5,0,0,0,0,0,0,0,0.117,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate
+9155,basic,ok,0.6123,5,5,5,5,5,5,0,5,0.194,,ok
+9155,strict,no_cf_returned,0.6123,5,0,0,0,0,0,0,0,0.147,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate
+173,basic,ok,0.6496,5,5,5,5,5,5,0,5,0.269,,ok
+173,strict,no_cf_returned,0.6496,5,0,0,0,0,0,0,0,0.16,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate
+10930,basic,ok,0.6902,5,5,5,5,5,5,0,5,0.273,,ok
+10930,strict,no_cf_returned,0.6902,5,0,0,0,0,0,0,0,0.129,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate
+6044,basic,ok,0.7244,5,5,5,5,5,5,0,5,0.179,,ok
+6044,strict,no_cf_returned,0.7244,5,0,0,0,0,0,0,0,0.103,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate
+4453,basic,ok,0.7565,5,5,5,5,5,5,0,5,0.186,,ok
+4453,strict,no_cf_returned,0.7565,5,0,0,0,0,0,0,0,0.112,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate
+10674,basic,ok,0.7901,5,5,5,5,5,5,0,5,0.183,,ok
+10674,strict,no_cf_returned,0.7901,5,0,0,0,0,0,0,0,0.115,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate
+9452,basic,ok,0.8314,5,5,5,5,5,5,0,5,0.189,,ok
+9452,strict,no_cf_returned,0.8314,5,0,0,0,0,0,0,0,0.128,No counterfactuals found for any of the query points! Kindly check your configuration.,no_valid_candidate

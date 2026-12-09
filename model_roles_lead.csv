@@ -1,0 +1,10 @@
+model,role,seed,epochs,f1,accuracy,roc_auc,test_preds_differing_from_M0,prediction_fingerprint
+M0,generator,42,21,0.6078,0.6834,0.7357,0,c95fdd9a96da
+S1,selection,1,34,0.6081,0.6931,0.7373,78,b2d33e6e5299
+S2,selection,2,34,0.6599,0.7028,0.7379,108,2997ae9bdd35
+S3,selection,3,57,0.6551,0.6931,0.7336,130,b3ee91adde72
+E1,heldout,101,23,0.623,0.6972,0.7321,57,7ecbc2a1c920
+E2,heldout,102,27,0.6503,0.7004,0.7368,87,517729c36b15
+E3,heldout,103,28,0.6286,0.6891,0.735,73,420a7348c024
+E4,heldout,104,36,0.6576,0.6931,0.7381,136,fdf53fd386a8
+E5,heldout,105,18,0.6082,0.6745,0.7214,87,3dfe9f5a8d11
